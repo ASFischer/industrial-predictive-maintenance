@@ -1,0 +1,12 @@
+﻿pandas
+numpy
+pyarrow
+scikit-learn
+lightgbm
+statsmodels
+matplotlib
+jupyter
+ipykernel
+nbconvert
+pytest
+torch  # CPU: pip install torch --index-url https://download.pytorch.org/whl/cpu

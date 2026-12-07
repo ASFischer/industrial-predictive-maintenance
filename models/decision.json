@@ -1,0 +1,30 @@
+{
+ "recomendado": "iforest",
+ "thresholds": {
+  "zrule": {
+   "recall": 52.77581895473868,
+   "budget": 95.5
+  },
+  "iforest": {
+   "recall": 44.13615903975994,
+   "budget": 83.5
+  },
+  "lgbm": {
+   "recall": 40.01814680826234,
+   "budget": 100.0
+  },
+  "lgbm_agg": {
+   "recall": 20.751021122651416,
+   "budget": 97.0
+  },
+  "lstm": {
+   "recall": 87.73878471398054,
+   "budget": 99.8
+  }
+ },
+ "params": {
+  "lgbm": 20,
+  "lgbm_agg": 20,
+  "lstm": 26
+ }
+}
